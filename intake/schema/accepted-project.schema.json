@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lifepoint.example/schemas/accepted-project.schema.json",
+  "title": "Accepted AI Project Intake Record",
+  "type": "object",
+  "required": [
+    "intakeId",
+    "status",
+    "submittedAt",
+    "acceptedAt",
+    "project",
+    "governance",
+    "github",
+    "milestones"
+  ],
+  "properties": {
+    "intakeId": {
+      "type": "string",
+      "pattern": "^LP-AI-[0-9]{4}-[0-9]{4}$"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["accepted"]
+    },
+    "submittedAt": { "type": "string", "format": "date-time" },
+    "acceptedAt": { "type": "string", "format": "date-time" },
+    "project": {
+      "type": "object",
+      "required": ["name", "slug", "summary", "priority", "targetQuarter"],
+      "properties": {
+        "name": { "type": "string", "minLength": 3 },
+        "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "summary": { "type": "string", "minLength": 20 },
+        "businessOwner": { "type": "string" },
+        "technicalLead": { "type": "string" },
+        "priority": { "type": "string", "enum": ["low", "medium", "high", "critical"] },
+        "targetQuarter": { "type": "string", "pattern": "^[0-9]{4}-Q[1-4]$" }
+      }
+    },
+    "governance": {
+      "type": "object",
+      "required": ["dataClassification", "aiRiskTier", "approvedUseCases"],
+      "properties": {
+        "dataClassification": { "type": "string" },
+        "hipaaReview": { "type": "string" },
+        "aiRiskTier": { "type": "string" },
+        "approvedUseCases": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "prohibitedUseCases": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "github": {
+      "type": "object",
+      "required": ["repository", "defaultBranch", "visibility"],
+      "properties": {
+        "organization": { "type": "string" },
+        "repository": { "type": "string" },
+        "defaultBranch": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["public", "private", "internal"] },
+        "pagesSource": { "type": "string" }
+      }
+    },
+    "milestones": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "due", "exitCriteria"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "due": { "type": "string", "format": "date" },
+          "exitCriteria": {
+            "type": "array",
+            "items": { "type": "string" },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "links": { "type": "object" }
+  },
+  "additionalProperties": true
+}

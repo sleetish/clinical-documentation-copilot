@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="GitHub project hub for accepted AI intake LP-AI-2026-0142" />
+  <title>Clinical Documentation Copilot — Project Hub</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge">Accepted</span>
+        <h1 id="project-name">Loading project hub…</h1>
+        <p class="tagline" id="project-summary"></p>
+      </div>
+      <div class="header-meta">
+        <dl>
+          <div>
+            <dt>Intake ID</dt>
+            <dd><code id="intake-id">—</code></dd>
+          </div>
+          <div>
+            <dt>Accepted</dt>
+            <dd id="accepted-at">—</dd>
+          </div>
+          <div>
+            <dt>Target</dt>
+            <dd id="target-quarter">—</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </header>
+
+  <nav class="hub-nav" aria-label="Hub sections">
+    <a href="#pipeline">Intake → GitHub</a>
+    <a href="#governance">Governance</a>
+    <a href="#milestones">Milestones</a>
+    <a href="#github-capabilities">GitHub capabilities</a>
+  </nav>
+
+  <main id="main" class="main">
+    <section id="pipeline" class="panel pipeline-panel">
+      <h2>From intake pipeline to project hub</h2>
+      <p class="lead">
+        When a proposal passes governance review, the intake system emits a machine-readable
+        acceptance record. GitHub becomes the <strong>system of record for delivery</strong>—linking
+        that record to code, issues, docs, automation, and this status site.
+      </p>
+      <ol class="pipeline-flow" aria-label="Intake to GitHub flow">
+        <li>
+          <span class="step-num">1</span>
+          <strong>Submit</strong>
+          <span>Business &amp; clinical sponsors file in intake portal</span>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <strong>Review</strong>
+          <span>Privacy, security, and AI risk workflows</span>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <strong>Accept</strong>
+          <span>Record signed → <code>intake/records/*.json</code></span>
+        </li>
+        <li>
+          <span class="step-num">4</span>
+          <strong>Provision</strong>
+          <span>Repository templated with CODEOWNERS, templates, CI</span>
+        </li>
+        <li>
+          <span class="step-num">5</span>
+          <strong>Operate</strong>
+          <span>Issues, milestones, PRs, Pages hub (you are here)</span>
+        </li>
+      </ol>
+    </section>
+
+    <div class="grid-2">
+      <section id="governance" class="panel">
+        <h2>Governance</h2>
+        <ul class="meta-list" id="governance-meta"></ul>
+        <div class="dual-list">
+          <div>
+            <h3>Approved use cases</h3>
+            <ul id="approved-use-cases"></ul>
+          </div>
+          <div>
+            <h3>Prohibited</h3>
+            <ul id="prohibited-use-cases" class="prohibited"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="milestones" class="panel">
+        <h2>Delivery milestones</h2>
+        <p class="hint">Mirrored as GitHub Milestones and <code>milestone</code> issues.</p>
+        <div id="milestone-cards" class="milestone-cards"></div>
+      </section>
+    </div>
+
+    <section id="github-capabilities" class="panel">
+      <h2>GitHub as project hub</h2>
+      <p class="lead">Each card maps an intake need to a native GitHub capability in this repository.</p>
+      <div class="capability-grid" id="capability-grid"></div>
+    </section>
+
+    <section class="panel repo-panel">
+      <h2>Repository quick links</h2>
+      <p id="repo-base-hint" class="hint">Links resolve to your GitHub org/user when hosted on GitHub Pages.</p>
+      <div class="link-row" id="repo-links"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Demo hub for <strong>LP-AI-2026-0142</strong> —
+      <a id="footer-adr" href="adr/0001-repository-as-project-hub.md">ADR 0001: Repository as project hub</a>
+    </p>
+  </footer>
+
+  <script src="assets/hub.js" type="module"></script>
+</body>
+</html>

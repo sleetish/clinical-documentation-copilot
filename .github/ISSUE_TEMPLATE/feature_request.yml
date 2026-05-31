@@ -1,0 +1,32 @@
+name: Feature request
+description: Propose capability within approved use cases
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: checkboxes
+    id: governance
+    attributes:
+      label: Governance attestation
+      options:
+        - label: This request aligns with an approved use case in the intake record
+          required: true
+        - label: This request does NOT expand PHI scope or autonomous clinical decision-making
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: input
+    id: milestone
+    attributes:
+      label: Target milestone (M1 / M2 / M3)
+    validations:
+      required: true

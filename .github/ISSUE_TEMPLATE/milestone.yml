@@ -1,0 +1,31 @@
+name: Milestone work item
+description: Track deliverable tied to an intake milestone
+title: "[Milestone]: "
+labels: ["milestone"]
+body:
+  - type: dropdown
+    id: milestone-id
+    attributes:
+      label: Milestone
+      options:
+        - M1 — Foundation & guardrails
+        - M2 — Pilot in two service lines
+        - M3 — Enterprise rollout readiness
+    validations:
+      required: true
+  - type: textarea
+    id: exit-criteria
+    attributes:
+      label: Exit criteria addressed
+      description: Which intake exit criteria does this issue satisfy?
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Task checklist
+      value: |
+        - [ ] Design / ADR updated
+        - [ ] Implementation complete
+        - [ ] Tests / evaluation evidence attached
+        - [ ] Runbook or docs updated

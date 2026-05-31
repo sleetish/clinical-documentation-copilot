@@ -1,0 +1,28 @@
+name: Governance review
+description: Request HIPAA, AI risk, or security review
+title: "[Governance]: "
+labels: ["governance"]
+body:
+  - type: dropdown
+    id: review-type
+    attributes:
+      label: Review type
+      options:
+        - HIPAA / privacy
+        - AI risk tier change
+        - New data source
+        - Production promotion
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope of change
+      description: What is changing, and what data flows are affected?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Links to ADRs, threat models, test results, or intake amendments.

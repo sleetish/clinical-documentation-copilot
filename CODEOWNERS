@@ -1,0 +1,6 @@
+# Default owners for the accepted project hub (demo teams — replace with real GitHub teams)
+* @lifepoint-health/enterprise-ai
+
+/intake/ @lifepoint-health/enterprise-ai @lifepoint-health/clinical-informatics
+/docs/adr/ @lifepoint-health/clinical-informatics
+/.github/ @lifepoint-health/enterprise-ai

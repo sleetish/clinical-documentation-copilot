@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Intake portal (read-only)
+    url: https://intake.example.lifepoint/internal
+    about: View submission history; new proposals must go through intake, not this repo.
+  - name: Security disclosure
+    url: https://github.com/lifepoint-health/clinical-documentation-copilot/security/policy
+    about: Report vulnerabilities privately per SECURITY.md.

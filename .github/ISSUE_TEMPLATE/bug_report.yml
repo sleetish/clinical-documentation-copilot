@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a defect in the copilot or hub tooling
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: intake-id
+    attributes:
+      label: Intake ID
+      placeholder: LP-AI-2026-0142
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Pilot hospital A
+        - Pilot hospital B
+        - Synthetic evaluation
+        - Local development
+    validations:
+      required: true

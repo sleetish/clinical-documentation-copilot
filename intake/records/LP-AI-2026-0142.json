@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema/accepted-project.schema.json",
+  "intakeId": "LP-AI-2026-0142",
+  "status": "accepted",
+  "submittedAt": "2026-05-12T14:22:00Z",
+  "acceptedAt": "2026-05-28T09:15:00Z",
+  "project": {
+    "name": "Clinical Documentation Copilot",
+    "slug": "clinical-documentation-copilot",
+    "summary": "AI-assisted drafting and refinement of clinical documentation within approved EHR workflows, with human-in-the-loop review.",
+    "businessOwner": "Chief Medical Information Officer",
+    "technicalLead": "Enterprise AI Platform",
+    "priority": "high",
+    "targetQuarter": "2026-Q4"
+  },
+  "governance": {
+    "dataClassification": "PHI-adjacent",
+    "hipaaReview": "completed",
+    "aiRiskTier": "tier-2",
+    "approvedUseCases": [
+      "Draft progress notes from structured visit data",
+      "Suggest ICD-10 codes for physician confirmation",
+      "Summarize prior encounters for rounding"
+    ],
+    "prohibitedUseCases": [
+      "Autonomous diagnosis without clinician sign-off",
+      "Training on production PHI without de-identification"
+    ]
+  },
+  "github": {
+    "organization": "lifepoint-health",
+    "repository": "clinical-documentation-copilot",
+    "defaultBranch": "main",
+    "visibility": "private",
+    "pagesSource": "docs/",
+    "teams": {
+      "maintainers": "@lifepoint-health/enterprise-ai",
+      "reviewers": "@lifepoint-health/clinical-informatics"
+    }
+  },
+  "milestones": [
+    {
+      "id": "M1",
+      "title": "Foundation & guardrails",
+      "due": "2026-07-31",
+      "exitCriteria": [
+        "Threat model and logging baseline approved",
+        "Synthetic-data evaluation harness in CI"
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "Pilot in two service lines",
+      "due": "2026-10-15",
+      "exitCriteria": [
+        "Clinician acceptance ≥ 70% in pilot survey",
+        "Median time-to-sign reduced by 15%"
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "Enterprise rollout readiness",
+      "due": "2026-12-01",
+      "exitCriteria": [
+        "Runbooks and on-call rotation documented",
+        "Security sign-off for production scale"
+      ]
+    }
+  ],
+  "links": {
+    "intakePortal": "https://intake.example.lifepoint/internal/LP-AI-2026-0142",
+    "architectureDecisionRecord": "docs/adr/0001-repository-as-project-hub.md"
+  }
+}
