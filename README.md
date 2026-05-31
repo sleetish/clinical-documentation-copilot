@@ -33,7 +33,7 @@ The site loads the intake record and renders governance, milestones, and links t
 ## Quick start (local)
 
 ```bash
-git clone https://github.com/<your-org>/clinical-documentation-copilot.git
+git clone https://github.com/sleetish/clinical-documentation-copilot.git
 cd clinical-documentation-copilot
 python -m pip install jsonschema
 python scripts/validate_intake.py

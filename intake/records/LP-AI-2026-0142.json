@@ -28,7 +28,7 @@
     ]
   },
   "github": {
-    "organization": "lifepoint-health",
+    "organization": "sleetish",
     "repository": "clinical-documentation-copilot",
     "defaultBranch": "main",
     "visibility": "private",
